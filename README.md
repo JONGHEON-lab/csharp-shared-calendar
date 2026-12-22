@@ -6,6 +6,12 @@ C# WinForms와 MySQL로 만든 데스크톱 일정 관리 프로그램입니다.
 - **인원**: 5명 (팀 프로젝트)
 - **개발 환경**: C# (.NET 6, WinForms), MySQL 8, Visual Studio 2022
 
+## 시연영상
+
+[![시연영상 보기](https://img.youtube.com/vi/D9rX6sw2-D4/hqdefault.jpg)](https://youtu.be/D9rX6sw2-D4)
+
+▶ [YouTube에서 시연영상 보기](https://youtu.be/D9rX6sw2-D4)
+
 ## 주요 기능
 
 | 구분 | 기능 |
